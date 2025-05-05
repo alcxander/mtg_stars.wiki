@@ -1,0 +1,10 @@
+ideas for the page
+
+
+1. user can see how people voted on the last card they just voted on
+2. add color fade on the card when swiping, maybe update toast colors too
+3. add user system where they login and 
+4. add default format selection when loading page first
+5. when format is empty can't undo that but
+6. add format selection to format based on what sets are legal based on current setup
+7. after selecting a format, cant like it anymore for some reason all swipe actions fail
